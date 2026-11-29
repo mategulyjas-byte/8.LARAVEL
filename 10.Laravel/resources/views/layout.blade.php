@@ -19,29 +19,44 @@
     
 <header>
 
+<button> <a href="/hu">Hungary</a></button>
+<button><a href="/en">English</a></button>
+
+
+
 <nav class="navbar navbar-expand-lg bg-body-tertiary">
              <img  id="logo1" src="{{asset("logo.png")}}" alt="">
 
   <div class="container-fluid">
 
 
-    <a class="navbar-brand" href="#">Navbar</a>
+    <a class="navbar-brand" href="#">{{__("Menu")}}</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
+          <button  type="button" class="btn btn-outline-primary"  >          <a class="nav-link active" aria-current="page" href="/">{{__("Welcome")}}</a></button>         
+        <li class="nav-item">
+          <button  type="button" class="btn btn-outline-success"> <a class="nav-link" href="/about">{{__("About")}}</a>
+   </button>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Features</a>
+          <button type="button" class="btn btn-info" ><a class="nav-link" href="/situation/index">{!!__("In what life situations <br> can you turn to me?")!!}</a>
+</button>
         </li>
+
         <li class="nav-item">
-          <a class="nav-link" href="#">Pricing</a>
+
+          <button ><a class="nav-link" href="/contact/index">{{__("Contact")}}</a>
+</button>
         </li>
         <li class="nav-item">
           <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        
+        
+        
         </li>
       </ul>
     </div>
@@ -54,19 +69,18 @@
 
     <aside>
 
-<ul>
-1. Lelki egyensúly és belső erőforrások
-</ul>
-<ul>
-2. Munkahelyi jóllét és megelőzés
-</ul>
-<ul>
-3. Kapcsolatok és támogatás
-</ul>
+<a href="/situation/index"><div>{{__("In what life situations can you turn to me?")}}</div></a>
+
+<br>
 
 <ul>
-4. Pozitív érzelmek és szemlélet
-</ul>
+  <a href="/situation/index#emotional">{{__("Emotional balance and internal resources")}}</a>  </ul>
+<ul>
+  <a href="/situation/index#workplace">{{__("Workplace Well-being and Prevention")}}    </a></ul>
+<ul>
+  <a href="/situation/index#relationship">{{__("Relationships and Support")}} </a></ul>
+<ul>
+<a href="/situation/index#positive">  {{__("Positive emotions and mindset")}} </a></ul>
 
     </aside>
 <main>
@@ -91,6 +105,6 @@
 
 
 
-        {{-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script> --}}
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
