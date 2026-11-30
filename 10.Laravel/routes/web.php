@@ -16,6 +16,6 @@ Route::middleware(LangMiddleware::class)->group(function () {
     Route::get('/about', [AboutController::class, ('index')]);
 
     Route::resource('/situation/index', SituationController::class);
-    Route::resource("/contact/index", ContactController::class);
+    Route::resource("/contact", ContactController::class);
 
 });

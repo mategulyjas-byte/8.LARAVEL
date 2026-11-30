@@ -7,7 +7,7 @@
 <h2>{{__("Contact")}}</h2>
 
 
-<form action="" method="POST">
+<form action="{{route('contact.store')}}" method="POST">
     @csrf
     
     <label for="name">{{__("What can I call you?")}}</label>
@@ -31,7 +31,12 @@
 <br>
 
 <label for="situation">{{__("In what kind of life situation can I help?")}}</label>
-<select name="situation" id="situation">
+<select name="situation" id="situation" >
+@foreach ($situations as $situation)
+      <option value="{{ $situation}}">  {{__('situation.'.$situation)}}     </option>  
+@endforeach
+
+</select>
 
 @error('situation')
     <div>{{$message}}</div>

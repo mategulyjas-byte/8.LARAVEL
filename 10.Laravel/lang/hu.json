@@ -44,7 +44,9 @@
 "Your phone number":"Telefonszámod",
 "In what kind of life situation can I help?":"Milyen élethelyzetben segythetek?",
 "Your message to me":"Üzeneted számomra",
-"If you have a message or comment to share, please write it to me here.":"A van megosztandó üzeneted, észrevételed, kérlek itt írd meg számomra"
-
-
+"If you have a message or comment to share, please write it to me here.":"A van megosztandó üzeneted, észrevételed, kérlek itt írd meg számomra",
+"situation.emotional":"Lelki egyensúly és belső erőforrások",
+"situation.workplace":"Munkahelyi jóllét és megelőzés",
+"situation.relationship":"Kapcsolatok és támogatás",
+"situation.positive":"Pozitív érzelmek és szemlélet"
 }

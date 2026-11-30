@@ -49,7 +49,7 @@
 
         <li class="nav-item">
 
-          <button ><a class="nav-link" href="/contact/index">{{__("Contact")}}</a>
+          <button ><a class="nav-link" href="/contact/create">{{__("Contact")}}</a>
 </button>
         </li>
         <li class="nav-item">

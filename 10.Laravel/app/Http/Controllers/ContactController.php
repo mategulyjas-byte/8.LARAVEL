@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Contact;
 use Illuminate\Http\Request;
 
 class ContactController extends Controller
@@ -11,10 +12,8 @@ class ContactController extends Controller
      */
     public function index()
     
-    {
-    $title=__("Connection");
-
-    return view("/contact", compact("title"));
+    {//
+    
     }
 
     /**
@@ -22,7 +21,10 @@ class ContactController extends Controller
      */
     public function create()
     {
-        //
+        $title=__("Connection");
+        $situations=["emotional","workplace","relationship","positive"] ;
+
+    return view("contact", compact("title", "situations"));
     }
 
     /**
@@ -30,8 +32,20 @@ class ContactController extends Controller
      */
     public function store(Request $request)
     {
-        //
-    }
+             $title=__("Connection");
+
+           $validated=  $request->validate([
+
+           "name"=>"required|min:1",
+           "email"=>"required|unique:contacts,email",
+           "phone"=>"required|numeric|unique:contacts,email|digits_between:6,20",
+           "situation"=>"required|in:emotional,workplace,relationship,positive",
+           "message"=>"nullable|string"
+
+           ]);
+
+           Contact::create($validated)
+    ;}
 
     /**
      * Display the specified resource.
