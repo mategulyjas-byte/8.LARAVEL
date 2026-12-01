@@ -2,8 +2,10 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\ContactMail;
 use App\Models\Contact;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Mail;
 
 class ContactController extends Controller
 {
@@ -34,7 +36,7 @@ class ContactController extends Controller
     {
              $title=__("Connection");
 
-           $validated=  $request->validate([
+         $validated=  $request->validate([
 
            "name"=>"required|min:1",
            "email"=>"required|unique:contacts,email",
@@ -44,7 +46,11 @@ class ContactController extends Controller
 
            ]);
 
-           Contact::create($validated)
+          $contact= Contact::create($validated);
+
+           Mail::to($contact->email)->send(new ContactMail($contact->name, $contact->situation))
+
+        
     ;}
 
     /**
