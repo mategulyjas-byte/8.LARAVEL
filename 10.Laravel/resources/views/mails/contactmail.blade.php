@@ -12,16 +12,21 @@
 {{__("I will get in touch with you within 24 hours, and we will discuss your options in detail.")}}
 
 
-{{__("Best regards,")}}
+{{__("Best regards")}},
+<br>
 Mészáros Angéla (Angi)
+<br>
+{{__("email")}}: mamentalangi@gmail.com
+<br>
+{{__("phone")}}: 705662675
+<br>
 MAmental
 
-<img  src="{{$message->embed(public_path("logo.png"))}}" alt="">
+<img style=" width:100px !important "  src="{{$message->embed(public_path("logo.png"))}}" alt="">
 
-<x-mail::button :url="''">
-Button Text
-</x-mail::button>
-
-Thanks,<br>
+<x-mail::button url="google.hu">
+Mamental honlapja</x-mail::button>
+<br>
+{{__("Thanks")}},<br>
 {{ config('app.name') }}
 </x-mail::message>

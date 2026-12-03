@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Mail\ContactMail;
+use App\Mail\OwnerMail;
 use App\Models\Contact;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Mail;
@@ -48,9 +49,11 @@ class ContactController extends Controller
 
           $contact= Contact::create($validated);
 
-           Mail::to($contact->email)->send(new ContactMail($contact->name, $contact->situation))
+           Mail::to($contact->email)->send(new ContactMail($contact->name, $contact->situation));
 
-        
+       $owner=env("MAIL_OWNER");
+            Mail::to($owner)->send(new OwnerMail($contact))
+
     ;}
 
     /**
