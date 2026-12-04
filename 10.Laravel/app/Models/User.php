@@ -21,8 +21,14 @@ class User extends Authenticatable
     protected $fillable = [
         'name',
         'email',
+        "phone",
         'password',
+        'emailvalidated_token',
+        'email_verified_at',
+
     ];
+
+    protected $guarded=[];
 
     /**
      * The attributes that should be hidden for serialization.

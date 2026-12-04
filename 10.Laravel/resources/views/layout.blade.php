@@ -49,9 +49,22 @@
 
         <li class="nav-item">
 
-          <button ><a class="nav-link" href="/contact/create">{{__("Contact")}}</a>
-</button>
+          <button ><a class="nav-link" href="/contact/create">{{__("Contact")}}</a></button>
         </li>
+
+
+
+        <li class="nav-item">
+
+          <button ><a class="nav-link" href="/register/create">{{__("Registration")}}</a></button>
+        </li>
+
+        <li class="nav-item">
+
+          <button ><a class="nav-link" href="/login/create">{{__("Login")}}</a></button>
+        </li>
+
+
         <li class="nav-item">
           <a class="nav-link disabled" aria-disabled="true">Disabled</a>
         

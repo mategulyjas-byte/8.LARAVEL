@@ -57,5 +57,21 @@
 "Best regards":"Üdvözlettel",
 "phone":"telefon",
 "email":"e-mail",
-"Thanks":"Üdvözlettel"
+"Thanks":"Üdvözlettel",
+
+"Give your firtsname":"Hogyan szólíthatlak (keresztnév)",
+"Give your password":"Add meg a jelszavad",
+"Confirmed your password":"Erősítsd meg a jelszavad",
+"Start my journey":"Elindulok az úton",
+"Create your personal space":"Saját tér létrehozása",
+"A safe, confidential place to track your personal growth.":"Ahol biztonságos, diszkrét környezetben követheted nyomon a fejlődésedet.",
+"Registration":"Regisztráció",
+
+"Access my personal area":"Belépés a személyes felületemre",
+"Login":"Belépés",
+"My email address":"E-mail címem",
+"My password":"Jelszavam",
+"Access":"Belépés",
+"Remember me":"Jegyezz meg"
+
 }

@@ -41,7 +41,7 @@ class ContactController extends Controller
 
            "name"=>"required|min:1",
            "email"=>"required|unique:contacts,email",
-           "phone"=>"required|numeric|unique:contacts,email|digits_between:6,20",
+           "phone"=>"required|numeric|unique:contacts,phone|digits_between:6,20",
            "situation"=>"required|in:emotional,workplace,relationship,positive",
            "message"=>"nullable|string"
 
